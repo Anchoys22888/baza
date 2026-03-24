@@ -1,0 +1,26 @@
+body{
+    text-align: center;
+    background: linear-gradient(to right, rgb(25, 0, 65) 50%, rgb(48, 0, 66) 50%);
+    color: bisque;
+}
+h1{
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(111, 173, 173);
+    transform: translateX(-200px);
+}
+h2{
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transform: translateX(200px);
+    color: rgb(126, 110, 40);
+}
+p{
+    transform: translateX(-300);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: brown;
+}
+h3{
+    font-size: 150px;
+    color: aliceblue;
+}
